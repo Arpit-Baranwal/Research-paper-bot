@@ -1,0 +1,26 @@
+# Environment
+.env
+
+# Vector store (large binary files, regenerate with ingest.py)
+chroma_db/
+
+# SQLite database (runtime data)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+
+# PDFs (large files — store elsewhere or add separately if desired)
+pdf/
+
+# Misc
+.DS_Store
+*.csv

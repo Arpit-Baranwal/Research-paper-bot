@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Paper RAG</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <!-- ── Sidebar ─────────────────────────────────────────────── -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <span class="logo">&#128196;</span>
+      <h1>Paper RAG</h1>
+    </div>
+
+    <div class="status-card" id="statusCard">
+      <div class="status-row">
+        <span class="dot" id="statusDot"></span>
+        <span id="statusText">Checking…</span>
+      </div>
+      <div class="status-detail" id="statusDetail"></div>
+    </div>
+
+    <button class="new-chat-btn" id="newChatBtn">+ New conversation</button>
+
+    <div class="threads-panel">
+      <h2>Conversations</h2>
+      <ul id="threadsList"></ul>
+    </div>
+
+    <div class="sources-panel">
+      <h2>Sources used</h2>
+      <ul id="sourcesList"><li class="empty">No sources yet</li></ul>
+    </div>
+  </aside>
+
+  <!-- ── Main chat area ──────────────────────────────────────── -->
+  <main class="chat-container">
+    <div class="messages" id="messages">
+      <div class="welcome">
+        <span class="welcome-icon">&#129302;</span>
+        <h2>Ask about your research papers</h2>
+        <p>Your knowledge base is loaded with <strong id="welcomeCount">–</strong> indexed chunks across all PDFs.</p>
+      </div>
+    </div>
+
+    <div class="input-bar">
+      <textarea
+        id="inputBox"
+        placeholder="Ask a question about your papers…"
+        rows="1"
+      ></textarea>
+      <button id="sendBtn" title="Send">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+    <p class="disclaimer">Answers are grounded in the indexed PDFs only.</p>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
