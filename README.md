@@ -91,7 +91,15 @@ OPENAI_API_KEY=sk-...
 HUGGINGFACEHUB_API_TOKEN=hf_...
 ```
 
-### 3. Place PDFs in the `pdf/` folder
+### 3. Create the `pdf/` folder and add your PDFs
+
+The `pdf/` directory is **not created automatically** — you must create it manually before running the ingestion step:
+
+```bash
+mkdir pdf
+```
+
+Then place your PDF files inside it:
 
 ```
 papers/pdf/
