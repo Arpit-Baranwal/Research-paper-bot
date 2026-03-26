@@ -21,6 +21,9 @@ build/
 # PDFs (large files — store elsewhere or add separately if desired)
 pdf/
 
+# Claude Code
+.claude/
+
 # Misc
 .DS_Store
 *.csv
